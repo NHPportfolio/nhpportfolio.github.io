@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- keep this page out of search engines, like the main site: reachable only via the direct link -->
+<meta name="robots" content="noindex, nofollow">
+
+<title>Natalie Holly-Purviance, Consulting</title>
+<meta name="description" content="Atlanta-based consultant for civic technology organizations, funders, and public-interest teams: convening design, field research and case studies, and responsible AI tools.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Natalie Holly-Purviance, Consulting">
+<meta property="og:description" content="Convenings, field research, and responsible AI for civic technology organizations, funders, and public-interest teams. Atlanta, GA.">
+<meta property="og:url" content="https://nhpportfolio.github.io/consulting/">
+<meta property="og:image" content="https://nhpportfolio.github.io/consulting/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Natalie Holly-Purviance: Convenings, Field Research, and Responsible AI. Atlanta, GA.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Natalie Holly-Purviance, Consulting">
+<meta name="twitter:description" content="Convenings, field research, and responsible AI for civic technology organizations, funders, and public-interest teams. Atlanta, GA.">
+<meta name="twitter:image" content="https://nhpportfolio.github.io/consulting/og-image.png">
+
+<!-- svg favicon: navy tile, serif n -->
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --paper:#FBFBF9;--ink:#1A1A1A;--body:#3A3A3A;--navy:#1F3A5F;--slate:#5F626A;--line:#E4E3DE;--tint:#F2F1EC;
+    --band:#1F3A5F;--band-ink:#FBFBF9;--band-soft:#C9D6E8;--accent:#C8892B;
+    --serif:"Fraunces",Georgia,"Times New Roman",serif;
+    --sans:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+    color-scheme:light;
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){
+      --paper:#14161A;--ink:#ECEBE6;--body:#C9C8C2;--navy:#9DB8DC;--slate:#9A9DA5;--line:#2C2F35;--tint:#1C1F24;
+      --band:#1A2A40;--band-ink:#ECEBE6;--band-soft:#A9BCD6;--accent:#E0A54F;color-scheme:dark;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#14161A;--ink:#ECEBE6;--body:#C9C8C2;--navy:#9DB8DC;--slate:#9A9DA5;--line:#2C2F35;--tint:#1C1F24;
+    --band:#1A2A40;--band-ink:#ECEBE6;--band-soft:#A9BCD6;--accent:#E0A54F;color-scheme:dark;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:var(--navy)}
+  .wrap{max-width:60rem;margin:0 auto;padding:0 1rem}
+  @media (min-width:480px){.wrap{padding:0 1.5rem}}
+  section.block{padding:clamp(3rem,7vw,4.5rem) 0}
+
+  /* hero band */
+  .hero{background:var(--band);color:var(--band-ink);padding:clamp(3.5rem,9vw,6.5rem) 0 clamp(3rem,7vw,4.5rem);position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-8rem;top:-8rem;width:26rem;height:26rem;border-radius:50%;border:1px solid rgba(255,255,255,.12)}
+  .hero::before{content:"";position:absolute;right:-3rem;top:-3rem;width:16rem;height:16rem;border-radius:50%;border:1px solid rgba(255,255,255,.12)}
+  .head-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2rem;position:relative;z-index:1}
+  .head-text{flex:1 1 22rem;min-width:0}
+  .kicker{font-family:var(--mono);font-size:0.74rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--band-soft)}
+  .kicker::before{content:"";display:inline-block;width:1.8rem;height:2px;background:var(--accent);vertical-align:middle;margin-right:0.7rem}
+  .name{margin-top:1rem;font-family:var(--serif);font-weight:500;font-size:clamp(2.5rem,7vw,4.2rem);line-height:1.02;letter-spacing:-0.01em}
+  .tagline{margin-top:1rem;font-family:var(--serif);font-weight:400;font-style:italic;font-size:clamp(1.3rem,3vw,1.75rem);color:var(--band-soft)}
+  .lead{margin-top:1.2rem;max-width:36rem;font-size:clamp(1.05rem,2.3vw,1.18rem)}
+  .contact{margin-top:1.6rem;font-family:var(--mono);font-size:0.82rem;display:flex;flex-wrap:wrap;gap:0.4rem 1rem}
+  .contact a,.contact span{color:var(--band-soft);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.2);overflow-wrap:anywhere}
+  .contact span{border:none}
+  .contact a:hover{color:var(--band-ink);border-color:var(--band-ink)}
+  .headshot{flex:0 0 auto;width:clamp(120px,26vw,190px);aspect-ratio:1;object-fit:cover;border-radius:50%;border:4px solid rgba(255,255,255,.18)}
+
+  /* section heads */
+  .eyebrow{font-family:var(--mono);font-size:0.74rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--slate)}
+  .eyebrow::before{content:"";display:inline-block;width:1.8rem;height:2px;background:var(--accent);vertical-align:middle;margin-right:0.7rem}
+  .section-title{margin-top:0.7rem;font-family:var(--serif);font-weight:500;font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.12;max-width:40rem}
+  .section-note{margin-top:0.9rem;max-width:40rem;color:var(--body)}
+
+  /* stats */
+  .stats{background:var(--tint);border-bottom:1px solid var(--line)}
+  .proof{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(10.5rem,1fr));gap:1.6rem 1.4rem;padding:2.4rem 0}
+  .proof .num{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(2.2rem,5vw,2.9rem);line-height:1;color:var(--navy)}
+  .proof .what{display:block;margin-top:0.55rem;font-size:0.9rem;line-height:1.45;color:var(--body);border-top:1px solid var(--line);padding-top:0.55rem}
+
+  /* service cards */
+  .cards{display:grid;grid-template-columns:1fr;gap:1rem;margin-top:2rem}
+  @media (min-width:720px){.cards{grid-template-columns:1fr 1fr}}
+  .card{position:relative;background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:12px;padding:1.6rem 1.4rem 1.4rem;transition:transform .25s ease,box-shadow .25s ease}
+  .card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(20,30,50,.08)}
+  .card-top{display:flex;align-items:center;justify-content:space-between}
+  .icon{width:44px;height:44px;border-radius:10px;background:var(--tint);color:var(--navy);display:grid;place-items:center}
+  .card-num{font-family:var(--serif);font-size:1.6rem;color:var(--line);font-weight:500}
+  .card h3{margin-top:1rem;font-family:var(--serif);font-weight:500;font-size:1.4rem;line-height:1.2}
+  .card p{margin-top:0.6rem;color:var(--body);font-size:0.97rem}
+  .card .proof-line{margin-top:0.9rem;padding-top:0.8rem;border-top:1px dashed var(--line);font-size:0.9rem;color:var(--slate)}
+  .card .proof-line b{font-family:var(--mono);font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--navy);font-weight:500;margin-right:0.4rem}
+
+  /* process */
+  .process{background:var(--tint)}
+  .steps{list-style:none;display:grid;grid-template-columns:1fr;gap:1.6rem;margin-top:2.2rem;counter-reset:s}
+  @media (min-width:720px){.steps{grid-template-columns:repeat(3,1fr);gap:1.4rem}}
+  .steps li{position:relative;padding-top:3.4rem;counter-increment:s}
+  .steps li::before{content:counter(s,decimal-leading-zero);position:absolute;top:0;left:0;width:2.6rem;height:2.6rem;border-radius:50%;background:var(--navy);color:var(--paper);display:grid;place-items:center;font-family:var(--mono);font-size:0.85rem}
+  @media (min-width:720px){.steps li::after{content:"";position:absolute;top:1.3rem;left:3.2rem;right:-0.8rem;height:1px;background:var(--line)}.steps li:last-child::after{display:none}}
+  .steps h3{font-family:var(--serif);font-weight:500;font-size:1.3rem;line-height:1.2}
+  .steps p{margin-top:0.5rem;color:var(--body);font-size:0.97rem}
+
+  /* samples */
+  .grid{display:grid;grid-template-columns:1fr;gap:1.4rem;margin-top:2rem}
+  @media (min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+  .sample{margin:0}
+  .meta{font-family:var(--mono);font-size:0.72rem;letter-spacing:0.06em;color:var(--slate);text-transform:uppercase}
+  .sample h3{margin-top:0.8rem;font-family:var(--serif);font-weight:500;font-size:1.2rem;line-height:1.25}
+  .sample p{margin-top:0.3rem;color:var(--body);font-size:0.95rem}
+  .frame{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#000}
+  .frame img,.frame video{width:100%;height:100%;object-fit:cover;display:block}
+  .frame.shot{background:var(--tint)}
+  .frame.shot img{object-fit:cover;object-position:top}
+  .yt-link,.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+  .yt img{transition:transform .4s ease,opacity .2s ease}
+  .yt-link:hover img,.yt-link:focus-visible img{transform:scale(1.03);opacity:.9}
+  .play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(20,22,26,.78)}
+  .play::after{content:"";position:absolute;left:26px;top:20px;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff}
+  .audio-card{display:flex;align-items:center;gap:0.9rem;margin-top:1.4rem;padding:1.1rem 1.3rem;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;background:var(--tint);color:var(--navy);text-decoration:none;font-size:0.95rem;line-height:1.4}
+  .audio-card span{color:var(--body)}
+  .audio-card strong{color:var(--ink);font-weight:600}
+  .audio-card:hover,.audio-card:focus-visible{border-color:var(--navy)}
+
+  /* closing band */
+  .closing{background:var(--band);color:var(--band-ink);text-align:center}
+  .closing .section-title{margin:0.7rem auto 0}
+  .closing .eyebrow{color:var(--band-soft)}
+  .closing .section-note{margin:1rem auto 0;color:var(--band-soft)}
+  .cta{display:inline-block;margin-top:1.8rem;padding:0.9rem 1.5rem;border-radius:999px;background:var(--accent);color:#1A1A1A;text-decoration:none;font-weight:600}
+  .cta:hover,.cta:focus-visible{filter:brightness(1.06)}
+
+  /* work across */
+  .across{border-bottom:1px solid var(--line)}
+  .across .wrap{display:flex;flex-wrap:wrap;align-items:baseline;gap:0.6rem 1.6rem;padding-top:1.4rem;padding-bottom:1.4rem}
+  .across .label{font-family:var(--mono);font-size:0.7rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--slate)}
+  .across ul{list-style:none;display:flex;flex-wrap:wrap;gap:0.5rem 1.6rem}
+  .across li{font-family:var(--serif);font-size:1.05rem;color:var(--ink);white-space:nowrap}
+
+  /* about */
+  .about-grid{margin-top:1.2rem;max-width:44rem}
+  
+  .about-grid p{color:var(--body);font-size:1.05rem}
+  .about-grid p+p{margin-top:0.9rem}
+  .creds{list-style:none;border-left:3px solid var(--accent);padding-left:1.1rem}
+  .creds li{padding:0.45rem 0;font-size:0.95rem;color:var(--body);border-top:1px solid var(--line)}
+  .creds li:first-child{border-top:none}
+  .creds strong{display:block;font-family:var(--mono);font-size:0.68rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--navy);font-weight:500}
+
+  /* clients */
+  .clients{display:grid;grid-template-columns:1fr;gap:1rem;margin-top:2rem}
+  @media (min-width:720px){.clients{grid-template-columns:1fr 1fr}}
+  .client{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--navy);border-radius:10px;padding:1.3rem 1.3rem 1.2rem}
+  .client h3{margin-top:0.5rem;font-family:var(--serif);font-weight:500;font-size:1.25rem;line-height:1.2}
+  .client p{margin-top:0.5rem;color:var(--body);font-size:0.97rem}
+
+  footer{padding:1.4rem 0 2rem;font-family:var(--mono);font-size:0.76rem;color:var(--slate);display:flex;flex-wrap:wrap;gap:0.4rem 1rem;justify-content:space-between}
+  footer a{color:var(--slate);text-decoration:none;border-bottom:1px solid var(--line)}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+  @media (prefers-reduced-motion:no-preference){
+    .rise{opacity:0;transform:translateY(10px);animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
+    .d1{animation-delay:.05s}.d2{animation-delay:.13s}.d3{animation-delay:.21s}.d4{animation-delay:.29s}
+    @keyframes rise{to{opacity:1;transform:none}}
+  }
+  @media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap head-row">
+    <div class="head-text">
+      <p class="kicker rise d1">Consulting · Remote and Atlanta</p>
+      <h1 class="name rise d1">Natalie Holly-Purviance</h1>
+      <p class="tagline rise d2">Convenings, field research, and responsible AI.</p>
+      <p class="lead rise d3"><strong>Adopting AI well begins with trust.</strong> For fifteen years I've brought institutions and the people they serve into the same room. Now I help organizations do that as they adopt AI.</p>
+      <nav class="contact rise d4" aria-label="Contact">
+        <a href="mailto:Natalie.C.Holly@gmail.com">natalie.c.holly@gmail.com</a>
+        <a href="https://www.linkedin.com/in/nataliecholly" rel="noopener">linkedin.com/in/nataliecholly</a>
+        <a href="https://usesoven.com" rel="noopener">usesoven.com</a>
+        <span>atlanta, ga</span>
+      </nav>
+    </div>
+    <img class="headshot rise d2" alt="Portrait of Natalie Holly-Purviance" src="../headshot.jpg" width="190" height="190">
+  </div>
+</header>
+
+<main>
+  <section class="across" aria-label="Work across">
+    <div class="wrap">
+      <span class="label">Work across</span>
+      <ul>
+        <li>WABE (NPR/PBS Atlanta)</li><li>Harper's Magazine</li><li>USAID</li><li>PBS</li><li>CUNY Newmark J-School</li><li>Columbia Journalism School</li><li>Nordic AI Journalism</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="At a glance">
+    <ul class="wrap proof">
+      <li><span class="num">12+</span><span class="what">events a year at WABE (NPR/PBS Atlanta), with NPR hosts and audiences of up to 200+</span></li>
+      <li><span class="num">15+</span><span class="what">events a year at Actor's Express, some in person and virtual at the same time</span></li>
+      <li><span class="num">$500K+</span><span class="what">in institutional funding from grant proposals I wrote</span></li>
+      <li><span class="num">4 of 24</span><span class="what">projects chosen for the Nordic AI Journalism showcase, including soven</span></li>
+      <li><span class="num">EN · FR</span><span class="what">fully bilingual in English and French</span></li>
+    </ul>
+  </section>
+
+  <section class="block" aria-labelledby="about">
+    <div class="wrap">
+      <h2 class="eyebrow" id="about">About</h2>
+      <div class="about-grid">
+        <div>
+          <p>I'm the founder of soven, a source governance tool that helps newsrooms build a journalist-vetted record of who they quote. I developed it in the AI Journalism Lab: Builders program at the Craig Newmark Graduate School of Journalism at CUNY, where it was one of four projects selected from a cohort of 24 to present at the Nordic AI Journalism showcase.</p>
+          <p>My career spans public media, newsroom revenue, and international development, including Atlanta's NPR and PBS affiliate, Harper's Magazine, and the U.S. Agency for International Development (USAID). I previously produced work for PBS that screened at SXSW and Tribeca. I trained in data journalism at Columbia Journalism School's Lede Program, and I'm based in Atlanta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="services">
+    <div class="wrap">
+      <h2 class="eyebrow" id="services">Services</h2>
+      <div class="cards">
+      <article class="card">
+        <div class="card-top"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="2.5"/><circle cx="5" cy="10" r="2"/><circle cx="19" cy="10" r="2"/><path d="M8 20v-2a4 4 0 0 1 8 0v2"/><path d="M2 20v-1a3 3 0 0 1 4.5-2.6"/><path d="M22 20v-1a3 3 0 0 0-4.5-2.6"/></svg></span><span class="card-num">01</span></div>
+        <h3>Convening Design and Production</h3>
+        <p>I design and run convenings from start to finish: format, an agenda built with the people attending, speakers, vendors, and on-site management. A full summit or a single working session.</p>
+        <p class="proof-line">Programs with NPR hosts Steve Inskeep, Ayesha Rascoe, and Juana Summers, and a year-end gala for 150+ guests. I also co-lead DocShop South, a 15-week cohort of 18 filmmakers.</p>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></span><span class="card-num">02</span></div>
+        <h3>Field Research and Case Studies</h3>
+        <p>I interview officials, frontline staff, grantees, and the people a program serves, then turn what I learn into case studies, lessons-learned briefs, and impact summaries for funders and government.</p>
+        <p class="proof-line">Trained at Columbia's Lede Program. Ida B. Wells Investigative Reporting Fellow, 2026.</p>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span class="card-num">03</span></div>
+        <h3>Responsible AI Tools and Provenance</h3>
+        <p>I help organizations track where their information comes from, who contributed it, and when it was last checked, and I build small AI tools with human review built in.</p>
+        <p class="proof-line">soven, which records the sources behind every story with a reporter approving each record, and a newsroom tool that drafts impact summaries without fabricating figures.</p>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><span class="card-num">04</span></div>
+        <h3>Speaking and Facilitation</h3>
+        <p>Talks and facilitated sessions on keeping people accountable for AI in public-interest work, plus moderated conversations for live audiences.</p>
+        <p class="proof-line">Every community conversation, talkback, and pre-show talk at Actor's Express, with cast, crew, the Artistic Director, and outside guests.</p>
+      </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block process" aria-labelledby="clients">
+    <div class="wrap">
+      <h2 class="eyebrow" id="clients">Selected Results</h2>
+      <div class="clients">
+        <article class="client">
+          <p class="meta">Actor's Express · Director of Development · 2021–2022</p>
+          <h3>$500K+ in Institutional Funding</h3>
+          <p>Wrote every grant proposal for a $1.5M theater, securing more than $500K in institutional funding and exceeding revenue targets by 15%.</p>
+        </article>
+        <article class="client">
+          <p class="meta">285 South · Nonprofit Newsroom · 2026</p>
+          <h3>Revenue Strategy and an AI Impact Tool</h3>
+          <p>Designed and executed the newsroom's revenue strategy with its Editor-in-Chief, built its funder pipeline, and built a tool that drafts impact summaries from published stories without fabricating figures.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="how">
+    <div class="wrap">
+      <h2 class="eyebrow" id="how">How I Work</h2>
+      <ol class="steps">
+        <li><h3>Listen first.</h3><p>Before a convening or a report, I interview the people closest to the problem, so their experience shapes the agenda.</p></li>
+        <li><h3>Build it with the people in the room.</h3><p>Agendas, tools, and formats change based on what participants tell me, before and during the work.</p></li>
+        <li><h3>Leave with a next step.</h3><p>Every session ends with a commitment, an owner, and a date.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="samples">
+    <div class="wrap">
+      <h2 class="eyebrow" id="samples">Work Samples</h2>
+      <div class="grid">
+        <figure class="sample">
+          <div class="frame yt" data-id="sO_KQIUPchU"><a class="yt-link" href="https://www.youtube.com/watch?v=sO_KQIUPchU" rel="noopener" aria-label="Play video: Heathers: The Musical pre-show talk"><img src="https://i.ytimg.com/vi/sO_KQIUPchU/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play" aria-hidden="true"></span></a></div>
+          <p class="meta" style="margin-top:0.9rem">Actor's Express · 2021 · Live Programming</p>
+          <h3>Heathers: The Musical Pre-Show Talk</h3>
+          <p>Live programming I led for audiences. Filmed by IGNI Productions.</p>
+        </figure>
+        <figure class="sample">
+          <div class="frame"><video controls preload="none" playsinline poster="../impact/media/laura-barbera-poster.jpg" width="1280" height="720" aria-label="Cornerstone Society testimonial featuring Laura Barbera"><source src="../impact/media/laura-barbera-en.mp4" type="video/mp4"></video></div>
+          <p class="meta" style="margin-top:0.9rem">WABE · 2024 · Video Production</p>
+          <h3>Cornerstone Society</h3>
+          <p>Staff and donor testimonials. I wrote every script and produced the shoots. <a href="../impact/media/laura-barbera-es.mp4">Spanish version ↗</a></p>
+        </figure>
+        <figure class="sample">
+          <div class="frame yt" data-id="BX8xUbjYhBI"><a class="yt-link" href="https://www.youtube.com/watch?v=BX8xUbjYhBI" rel="noopener" aria-label="Play video: soven demo"><img src="https://i.ytimg.com/vi/BX8xUbjYhBI/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play" aria-hidden="true"></span></a></div>
+          <p class="meta" style="margin-top:0.9rem">soven · 2026 · In Testing in Newsrooms</p>
+          <h3>soven Demo</h3>
+          <p>Records the sources behind a newsroom's stories. A reporter confirms every entry before it's saved.</p>
+        </figure>
+        <figure class="sample">
+          <div class="frame shot"><img src="../impact/media/impact-generator.jpg" alt="The impact drafting tool's form, with fields for a published story, its outcome, the audience and the language" loading="lazy" width="500" height="506"></div>
+          <p class="meta" style="margin-top:0.9rem">Nonprofit Newsroom · 2026 · AI Tool</p>
+          <h3>Impact Drafting Tool</h3>
+          <p>Turns published stories into funder-facing drafts. Drafts only, nothing is sent, and it never invents figures.</p>
+        </figure>
+      </div>
+      <a class="audio-card" href="https://www.wabe.org/georgia-organizations-provide-emergency-relief-amid-government-collapse-and-years-long-crisis-in-haiti/" rel="noopener">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0-9 9v6a3 3 0 0 0 3 3h2v-8H5v-1a7 7 0 0 1 14 0v1h-3v8h2a3 3 0 0 0 3-3v-6a9 9 0 0 0-9-9z"></path></svg>
+        <span><strong>Field interviews: Georgia Organizations Respond to an International Humanitarian Crisis</strong><br>WABE 90.1 FM · April 2024 · I conducted and translated the interviews</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="block closing" aria-labelledby="hire">
+    <div class="wrap">
+      <p class="eyebrow">Working Together</p>
+      <h2 class="section-title" id="hire">Have a convening or project in mind?</h2>
+      <p class="section-note">I take on project-based and part-time engagements, remote or in Atlanta. Rates depend on scope. Tell me about your project, and I'll send a short proposal.</p>
+      <a class="cta" href="mailto:Natalie.C.Holly@gmail.com?subject=Consulting%20inquiry">Email me about a project</a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>Updated December 2026</span>
+  <a href="mailto:Natalie.C.Holly@gmail.com">get in touch</a>
+</footer>
+<script>
+  // swap a YouTube thumbnail for the player on click, so the page loads fast
+  document.querySelectorAll(".yt").forEach(function (box) {
+    box.querySelector("a.yt-link").addEventListener("click", function (e) {
+      e.preventDefault();
+      var f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + box.dataset.id + "?autoplay=1&rel=0";
+      f.title = this.getAttribute("aria-label").replace("Play video: ", "");
+      f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      f.allowFullscreen = true;
+      box.innerHTML = "";
+      box.appendChild(f);
+    });
+  });
+</script>
+</body>
+</html>
