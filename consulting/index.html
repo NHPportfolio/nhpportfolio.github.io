@@ -184,6 +184,14 @@
   .case-study p{margin-top:0.6rem;color:var(--body);max-width:44rem}
   .text-link{display:inline-block;margin-top:1rem;font-weight:600;text-decoration:none;border-bottom:1px solid var(--accent)}
 
+  /* talks */
+  .talks{list-style:none;margin-top:1.2rem;display:grid;grid-template-columns:1fr;gap:0.9rem}
+  @media (min-width:720px){.talks{grid-template-columns:repeat(3,1fr)}}
+  .talks li{border-top:3px solid var(--accent);background:var(--tint);border-radius:0 0 10px 10px;padding:1.1rem 1.1rem 1.2rem}
+  .talks h3{font-family:var(--serif);font-weight:500;font-size:1.15rem;line-height:1.25}
+  .talks p{margin-top:0.45rem;color:var(--body);font-size:0.93rem}
+  .formats{margin-top:1rem;font-family:var(--mono);font-size:0.76rem;color:var(--slate)}
+
   footer{padding:1.4rem 0 2rem;font-family:var(--mono);font-size:0.76rem;color:var(--slate);display:flex;flex-wrap:wrap;gap:0.4rem 1rem;justify-content:space-between}
   footer a{color:var(--slate);text-decoration:none;border-bottom:1px solid var(--line)}
   :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
@@ -302,6 +310,19 @@
         <p class="proof-line">Spoken at the Toronto International Film Festival and the Nordic AI Journalism showcase. I also led every talkback and pre-show talk at Actor's Express.</p>
       </article>
       </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="talks">
+    <div class="wrap">
+      <h2 class="eyebrow" id="talks">Talks</h2>
+      <p class="section-note">Spoken at the Toronto International Film Festival and the Nordic AI Journalism showcase. Talks I give to conferences, convenings, and teams:</p>
+      <ul class="talks">
+        <li><h3>Adopting AI Well Begins With Trust</h3><p>What an intranet rollout, a federal reporting redesign, and a newsroom tool taught me about why people take up new technology.</p></li>
+        <li><h3>Keeping a Person in the Loop</h3><p>Lessons from building soven, where a reporter confirms every record, on designing AI tools that people stand behind.</p></li>
+        <li><h3>Listen Before You Launch</h3><p>How interviewing the people closest to a problem changes what gets built, bought, or funded.</p></li>
+      </ul>
+      <p class="formats">Keynote · Panel · Workshop · In person or virtual</p>
     </div>
   </section>
 
