@@ -163,6 +163,14 @@
   .client h3{margin-top:0.5rem;font-family:var(--serif);font-weight:500;font-size:1.25rem;line-height:1.2}
   .client p{margin-top:0.5rem;color:var(--body);font-size:0.97rem}
 
+  /* adoption */
+  .adopt{display:grid;grid-template-columns:1fr;gap:1rem;margin-top:1.4rem}
+  @media (min-width:720px){.adopt{grid-template-columns:1fr 1fr}}
+  .adopt article{border:1px solid var(--line);border-radius:12px;padding:1.4rem 1.3rem;background:var(--paper)}
+  .adopt .big{font-family:var(--serif);font-weight:500;font-size:clamp(2.4rem,6vw,3.2rem);line-height:1;color:var(--navy)}
+  .adopt h3{margin-top:0.6rem;font-family:var(--serif);font-weight:500;font-size:1.2rem;line-height:1.25}
+  .adopt p{margin-top:0.5rem;color:var(--body);font-size:0.97rem}
+
   footer{padding:1.4rem 0 2rem;font-family:var(--mono);font-size:0.76rem;color:var(--slate);display:flex;flex-wrap:wrap;gap:0.4rem 1rem;justify-content:space-between}
   footer a{color:var(--slate);text-decoration:none;border-bottom:1px solid var(--line)}
   :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
@@ -212,6 +220,27 @@
       <li><span class="num">4 of 24</span><span class="what">projects chosen for the Nordic AI Journalism showcase, including soven</span></li>
       <li><span class="num">EN · FR</span><span class="what">fully bilingual in English and French</span></li>
     </ul>
+  </section>
+
+  <section class="block" aria-labelledby="adoption">
+    <div class="wrap">
+      <h2 class="eyebrow" id="adoption">Adoption Results</h2>
+      <p class="section-note">Two times I helped people take up a new way of working, and it stuck.</p>
+      <div class="adopt">
+        <article>
+          <div class="big">100%</div>
+          <p class="meta" style="margin-top:0.7rem">Achievement Network · Office of the CEO</p>
+          <h3>Every Employee Adopted a New Staff Intranet</h3>
+          <p>A national education nonprofit of about 230 staff, most working remotely or in schools, was launching a new intranet. I ran a communications audit and a staff listening tour first, then wrote the launch messaging, training guides, and leader talking points around what I heard.</p>
+        </article>
+        <article>
+          <div class="big">80%</div>
+          <p class="meta" style="margin-top:0.7rem">USAID · $20M Infrastructure and Resettlement Project</p>
+          <h3>Fewer Reporting Delays</h3>
+          <p>I redesigned the project's reporting and trained 8 engineers and project managers, working in English and French, to run it. Delays fell because the people filing reports understood why the process existed.</p>
+        </article>
+      </div>
+    </div>
   </section>
 
   <section class="block" aria-labelledby="about">
